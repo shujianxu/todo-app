@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git --version)",
+      "Bash(gh --version)",
+      "Bash(gh auth *)",
+      "Bash(brew install *)",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(gh repo *)",
+      "Bash(which gh *)",
+      "Read(//opt/homebrew/Cellar/gh/2.92.0/bin/**)",
+      "Bash(/opt/homebrew/bin/gh repo *)",
+      "Bash(/opt/homebrew/bin/brew install *)",
+      "Bash(chmod +x \"/Users/shujianxu/Vibe Coding/todo-app/自动部署.sh\")"
+    ]
+  }
+}

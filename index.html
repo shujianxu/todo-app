@@ -3,19 +3,34 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>待办清单</title>
+    <title>团队待办清单</title>
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
+
+    <div id="nameModal" class="name-modal">
+      <div class="name-card">
+        <h2>你叫什么名字？</h2>
+        <p>让团队成员认识你</p>
+        <input id="nameInput" type="text" placeholder="输入你的名字..." maxlength="20" />
+        <button id="nameSubmit" type="button">进入</button>
+      </div>
+    </div>
+
     <main class="app-shell">
       <section class="todo-panel">
         <div class="header-wrap">
           <div>
-            <p class="eyebrow">待办清单</p>
-            <h1>To Do List</h1>
+            <p class="eyebrow">团队待办清单</p>
+            <h1>Team To Do</h1>
           </div>
-          <span class="subtitle">加油干！</span>
+          <div class="user-badge">
+            <span class="user-dot"></span>
+            <span id="currentUserName"></span>
+          </div>
         </div>
+
+        <div id="teamPanel" class="team-panel"></div>
 
         <div class="input-group">
           <input id="taskInput" type="text" placeholder="添加一个新任务..." />
@@ -27,13 +42,14 @@
         </div>
 
         <div class="list-toolbar">
-          <button id="clearAllButton" type="button" class="clear-all-button">全部删除</button>
+          <button id="clearAllButton" type="button" class="clear-all-button">删除我的全部任务</button>
         </div>
 
-        <ul id="taskList" class="task-list"></ul>
+        <div id="taskList"></div>
       </section>
     </main>
 
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
     <script src="script.js"></script>
   </body>
 </html>
